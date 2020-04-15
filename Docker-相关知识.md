@@ -1,6 +1,7 @@
 # Docker相关知识点
 
-** Docker容器的本质 **
+**Docker容器的本质**
+
 docker容器的本质是宿主机上的一个进程。
 Docker通过**namespace实现了资源隔离**，**通过cgroups实现了资源限制**，通过 **写时复制机制（copy-on-write）** 实现了高效的文件操作。
 
